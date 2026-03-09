@@ -142,7 +142,7 @@ The program prints a table containing:
 
 for each algorithm and state size.
 
-
+<img width="1041" height="410" alt="600 таблица" src="https://github.com/user-attachments/assets/af245692-4ea3-48a0-9159-3380888bc90d" />
 
 ---
 
@@ -154,6 +154,9 @@ The program generates graphs with:
 - Y axis — algorithm complexity (logarithmic scale)
 
 This allows visual comparison of algorithm performance.
+
+<img width="1920" height="946" alt="600 график" src="https://github.com/user-attachments/assets/141b7129-1202-45ae-8d6c-f7c007605131" />
+
 
 ---
 
